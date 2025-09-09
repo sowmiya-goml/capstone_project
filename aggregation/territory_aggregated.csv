@@ -1,0 +1,6 @@
+territory_id,region,country,continent,total_orders,total_quantity_sold,unique_customers,unique_products_sold,avg_order_quantity
+T001,North,USA,North America,123,1337,149,81,5.09867187345061
+T002,South,USA,North America,402,1017,146,79,3.9060327431956714
+T003,East,USA,North America,438,1978,189,89,3.243318112706323
+T004,West,USA,North America,298,1166,186,70,7.050816117164891
+T005,Central,USA,North America,495,1793,165,23,4.671246356793394
