@@ -1,25 +1,38 @@
-# AdventureWorks Linear Regression Project
+# 🚀 AdventureWorks Customer Lifetime Value (CLV) Prediction System
 
-This project contains aggregation and linear regression analysis for AdventureWorks database.
+A comprehensive machine learning solution for predicting Customer Lifetime Value using multiple approaches including deep learning with PyTorch and traditional models, featuring an interactive Streamlit web interface.
 
-## Setup Instructions
+## 📊 Project Overview
 
-1. **Install Required Packages:**
-   ```bash
-   pip install pandas sqlalchemy pymysql scikit-learn matplotlib seaborn numpy
-   ```
+This project implements a complete data science pipeline for Customer Lifetime Value prediction:
 
-2. **Run Data Aggregation (First):**
-   ```bash
-   cd d:\AdventureWorks\aggregation
-   python data_aggregation.py
-   ```
+- **🧠 Deep Learning Models**: PyTorch neural networks for advanced CLV prediction
+- **📈 Traditional ML Models**: Scikit-learn linear regression models
+- **🌐 Interactive Web App**: Streamlit-based user interface for real-time predictions
+- **🗄️ Database Integration**: MySQL stored procedures for data transformation
+- **📊 Data Analytics**: Customer segmentation and business insights
 
-3. **Run Linear Regression Models:**
-   ```bash
-   cd d:\AdventureWorks\linear_regression
-   python regression_models.py
-   ```
+## 🚀 Quick Start
+
+### 1. Clone the Repository
+```bash
+git clone https://github.com/sowmiya-goml/capstone_project.git
+cd capstone_project
+```
+
+### 2. Install Dependencies
+```bash
+pip install -r requirements.txt
+pip install torch torchvision streamlit plotly
+```
+
+### 3. Run the Deep Learning CLV Predictor
+```bash
+cd linear_regression
+streamlit run streamlit_clv_deep.py
+```
+
+**🌐 Access the app at: http://localhost:8503**
 
 ## Project Structure
 
